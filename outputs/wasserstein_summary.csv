@@ -1,0 +1,7 @@
+method,Mean,Median,Std,SE,Questions,CI_Lower,CI_Upper
+Fine-tuned (Direct),0.0784,0.0754,0.0447,0.0075,36,0.0637,0.0931
+Fine-tuned (Reasoning),0.1653,0.1489,0.0915,0.0152,36,0.1355,0.1951
+Baseline (Demographics),0.1721,0.1566,0.0862,0.0144,36,0.1439,0.2003
+Baseline (Temp=0),0.1727,0.1635,0.0869,0.0145,36,0.1443,0.2011
+Baseline (No Demo),0.2345,0.2028,0.128,0.0213,36,0.1928,0.2762
+Baseline (Chinese),0.2436,0.228,0.1021,0.017,36,0.2103,0.2769

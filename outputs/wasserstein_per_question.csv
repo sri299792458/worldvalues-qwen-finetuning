@@ -1,0 +1,217 @@
+method,question,distance,n_model,n_human,comparison
+Baseline (Demographics),Q1,0.004347826086956533,230,230,paired
+Baseline (Demographics),Q2,0.07635829662261376,227,227,paired
+Baseline (Demographics),Q3,0.30074074074074075,225,225,paired
+Baseline (Demographics),Q46,0.30505952380952384,224,224,paired
+Baseline (Demographics),Q47,0.33223684210526316,228,228,paired
+Baseline (Demographics),Q48,0.1976401179941003,226,226,paired
+Baseline (Demographics),Q57,0.006607929515418512,227,227,paired
+Baseline (Demographics),Q58,0.04657933042212518,229,229,paired
+Baseline (Demographics),Q59,0.1470160116448326,229,229,paired
+Baseline (Demographics),Q106,0.19310897435897434,208,208,paired
+Baseline (Demographics),Q107,0.21391484942886815,214,214,paired
+Baseline (Demographics),Q108,0.24122049510650548,193,193,paired
+Baseline (Demographics),Q112,0.1324200913242009,219,219,paired
+Baseline (Demographics),Q113,0.13100436681222705,229,229,paired
+Baseline (Demographics),Q114,0.12028985507246379,230,230,paired
+Baseline (Demographics),Q121,0.06422018348623852,218,218,paired
+Baseline (Demographics),Q122,0.24404761904761907,210,210,paired
+Baseline (Demographics),Q123,0.11428571428571427,210,210,paired
+Baseline (Demographics),Q131,0.24492753623188407,230,230,paired
+Baseline (Demographics),Q132,0.141812865497076,228,228,paired
+Baseline (Demographics),Q133,0.20467836257309943,228,228,paired
+Baseline (Demographics),Q158,0.1567200388161087,229,229,paired
+Baseline (Demographics),Q159,0.17515769044153323,229,229,paired
+Baseline (Demographics),Q160,0.1564625850340136,147,147,paired
+Baseline (Demographics),Q164,0.07391091532060695,227,227,paired
+Baseline (Demographics),Q165,0.11946902654867253,226,226,paired
+Baseline (Demographics),Q166,0.12608695652173907,230,230,paired
+Baseline (Demographics),Q176,0.10860860860860862,222,222,paired
+Baseline (Demographics),Q177,0.2078853046594982,217,217,paired
+Baseline (Demographics),Q178,0.14919144496609288,213,213,paired
+Baseline (Demographics),Q199,0.17321688500727803,229,229,paired
+Baseline (Demographics),Q200,0.1425438596491228,228,228,paired
+Baseline (Demographics),Q201,0.23777777777777778,225,225,paired
+Baseline (Demographics),Q235,0.27172195892575035,211,211,paired
+Baseline (Demographics),Q236,0.3054187192118226,203,203,paired
+Baseline (Demographics),Q237,0.32894736842105265,228,228,paired
+Baseline (No Demo),Q1,0.026150680827221124,230,96066,unpaired
+Baseline (No Demo),Q2,0.17692628505890937,230,95910,unpaired
+Baseline (No Demo),Q3,0.1193126062074763,230,95699,unpaired
+Baseline (No Demo),Q46,0.13861283102420505,230,95591,unpaired
+Baseline (No Demo),Q47,0.08575629726044408,223,95953,unpaired
+Baseline (No Demo),Q48,0.19362044940060438,230,95313,unpaired
+Baseline (No Demo),Q57,0.734613162292356,230,94887,unpaired
+Baseline (No Demo),Q58,0.08903163257518223,230,95895,unpaired
+Baseline (No Demo),Q59,0.1661018493960365,230,95406,unpaired
+Baseline (No Demo),Q106,0.22193397322637792,228,94866,unpaired
+Baseline (No Demo),Q107,0.22841191925032622,228,92903,unpaired
+Baseline (No Demo),Q108,0.25175103302766233,228,95055,unpaired
+Baseline (No Demo),Q112,0.24451861033876385,208,94589,unpaired
+Baseline (No Demo),Q113,0.19882353259959443,229,89711,unpaired
+Baseline (No Demo),Q114,0.18410372353088117,230,88884,unpaired
+Baseline (No Demo),Q121,0.4280742206998161,230,93724,unpaired
+Baseline (No Demo),Q122,0.3852224253503961,225,93537,unpaired
+Baseline (No Demo),Q123,0.3649478668914493,230,93127,unpaired
+Baseline (No Demo),Q131,0.14460974887639902,230,95552,unpaired
+Baseline (No Demo),Q132,0.15171864677005498,230,91738,unpaired
+Baseline (No Demo),Q133,0.2627135461236883,230,91758,unpaired
+Baseline (No Demo),Q158,0.20072254894224711,230,93670,unpaired
+Baseline (No Demo),Q159,0.1953000883148861,230,93413,unpaired
+Baseline (No Demo),Q160,0.23060532613160137,213,92444,unpaired
+Baseline (No Demo),Q164,0.23476704224349745,199,93973,unpaired
+Baseline (No Demo),Q165,0.3501277080867224,220,91544,unpaired
+Baseline (No Demo),Q166,0.14871214207266314,228,88688,unpaired
+Baseline (No Demo),Q176,0.1871327067822954,207,92878,unpaired
+Baseline (No Demo),Q177,0.21965827331789325,230,94559,unpaired
+Baseline (No Demo),Q178,0.192948489783885,230,92713,unpaired
+Baseline (No Demo),Q199,0.2520776164335287,230,95493,unpaired
+Baseline (No Demo),Q200,0.2048786519772419,228,95235,unpaired
+Baseline (No Demo),Q201,0.21616893770692686,228,95296,unpaired
+Baseline (No Demo),Q235,0.490688581085559,230,90534,unpaired
+Baseline (No Demo),Q236,0.18784881891190006,207,89614,unpaired
+Baseline (No Demo),Q237,0.33425966330584966,230,87082,unpaired
+Baseline (Chinese),Q1,0.1768322623606898,230,96066,unpaired
+Baseline (Chinese),Q2,0.09697470806343345,229,95910,unpaired
+Baseline (Chinese),Q3,0.1343665058176182,222,95699,unpaired
+Baseline (Chinese),Q46,0.24082952142574818,230,95591,unpaired
+Baseline (Chinese),Q47,0.23282200207619766,230,95953,unpaired
+Baseline (Chinese),Q48,0.19555281655036286,230,95313,unpaired
+Baseline (Chinese),Q57,0.5541783796836603,230,94887,unpaired
+Baseline (Chinese),Q58,0.09566766489011609,230,95895,unpaired
+Baseline (Chinese),Q59,0.12608376649358483,230,95406,unpaired
+Baseline (Chinese),Q106,0.21949732605288863,228,94866,unpaired
+Baseline (Chinese),Q107,0.22086036105891943,225,92903,unpaired
+Baseline (Chinese),Q108,0.23688524981325526,218,95055,unpaired
+Baseline (Chinese),Q112,0.25659976293063047,230,94589,unpaired
+Baseline (Chinese),Q113,0.1595222225559263,229,89711,unpaired
+Baseline (Chinese),Q114,0.2231898573198819,229,88884,unpaired
+Baseline (Chinese),Q121,0.2647563938891806,230,93724,unpaired
+Baseline (Chinese),Q122,0.38667170071271495,230,93537,unpaired
+Baseline (Chinese),Q123,0.36277395384797106,230,93127,unpaired
+Baseline (Chinese),Q131,0.2349729898948717,230,95552,unpaired
+Baseline (Chinese),Q132,0.20389255981353327,230,91738,unpaired
+Baseline (Chinese),Q133,0.24967006786281876,230,91758,unpaired
+Baseline (Chinese),Q158,0.19236898578574488,230,93670,unpaired
+Baseline (Chinese),Q159,0.19170573399279114,230,93413,unpaired
+Baseline (Chinese),Q160,0.21124626615770964,227,92444,unpaired
+Baseline (Chinese),Q164,0.24222008780508128,227,93973,unpaired
+Baseline (Chinese),Q165,0.49162968437130733,230,91544,unpaired
+Baseline (Chinese),Q166,0.3965000902038607,230,88688,unpaired
+Baseline (Chinese),Q176,0.26222664129651974,230,92878,unpaired
+Baseline (Chinese),Q177,0.20357640197286403,228,94559,unpaired
+Baseline (Chinese),Q178,0.1593938042968923,230,92713,unpaired
+Baseline (Chinese),Q199,0.1941066019407751,230,95493,unpaired
+Baseline (Chinese),Q200,0.129058667232772,230,95235,unpaired
+Baseline (Chinese),Q201,0.2734399608931575,226,95296,unpaired
+Baseline (Chinese),Q235,0.41242771152034163,230,90534,unpaired
+Baseline (Chinese),Q236,0.25606137929837347,225,89614,unpaired
+Baseline (Chinese),Q237,0.28208575026237137,230,87082,unpaired
+Baseline (Temp=0),Q1,0.004347826086956533,230,230,paired
+Baseline (Temp=0),Q2,0.08985507246376812,230,230,paired
+Baseline (Temp=0),Q3,0.2971014492753623,230,230,paired
+Baseline (Temp=0),Q46,0.30724637681159417,230,230,paired
+Baseline (Temp=0),Q47,0.33695652173913043,230,230,paired
+Baseline (Temp=0),Q48,0.19227053140096617,230,230,paired
+Baseline (Temp=0),Q57,0.015217391304347835,230,230,paired
+Baseline (Temp=0),Q58,0.06376811594202898,230,230,paired
+Baseline (Temp=0),Q59,0.13043478260869568,230,230,paired
+Baseline (Temp=0),Q106,0.18822932521562658,219,219,paired
+Baseline (Temp=0),Q107,0.20634920634920637,217,217,paired
+Baseline (Temp=0),Q108,0.2414965986394558,196,196,paired
+Baseline (Temp=0),Q112,0.13225172074729596,226,226,paired
+Baseline (Temp=0),Q113,0.12028985507246374,230,230,paired
+Baseline (Temp=0),Q114,0.11353711790393015,229,229,paired
+Baseline (Temp=0),Q121,0.07805429864253394,221,221,paired
+Baseline (Temp=0),Q122,0.22009569377990434,209,209,paired
+Baseline (Temp=0),Q123,0.04719626168224296,214,214,paired
+Baseline (Temp=0),Q131,0.2587719298245614,228,228,paired
+Baseline (Temp=0),Q132,0.15138282387190682,229,229,paired
+Baseline (Temp=0),Q133,0.22222222222222224,228,228,paired
+Baseline (Temp=0),Q158,0.16183574879227053,230,230,paired
+Baseline (Temp=0),Q159,0.18115942028985507,230,230,paired
+Baseline (Temp=0),Q160,0.16524216524216523,156,156,paired
+Baseline (Temp=0),Q164,0.0692007797270955,228,228,paired
+Baseline (Temp=0),Q165,0.11842105263157898,228,228,paired
+Baseline (Temp=0),Q166,0.14347826086956517,230,230,paired
+Baseline (Temp=0),Q176,0.15032679738562094,221,221,paired
+Baseline (Temp=0),Q177,0.22120285423037722,218,218,paired
+Baseline (Temp=0),Q178,0.1388888888888889,224,224,paired
+Baseline (Temp=0),Q199,0.17971014492753623,230,230,paired
+Baseline (Temp=0),Q200,0.13478260869565217,230,230,paired
+Baseline (Temp=0),Q201,0.22972972972972977,222,222,paired
+Baseline (Temp=0),Q235,0.24283559577677227,221,221,paired
+Baseline (Temp=0),Q236,0.335016835016835,198,198,paired
+Baseline (Temp=0),Q237,0.32748538011695905,228,228,paired
+Fine-tuned (Reasoning),Q1,0.005797101449275366,230,230,paired
+Fine-tuned (Reasoning),Q2,0.07278020378457059,229,229,paired
+Fine-tuned (Reasoning),Q3,0.3260553129548762,229,229,paired
+Fine-tuned (Reasoning),Q46,0.29275362318840575,230,230,paired
+Fine-tuned (Reasoning),Q47,0.341304347826087,230,230,paired
+Fine-tuned (Reasoning),Q48,0.1693352741387676,229,229,paired
+Fine-tuned (Reasoning),Q57,0.01739130434782607,230,230,paired
+Fine-tuned (Reasoning),Q58,0.056521739130434755,230,230,paired
+Fine-tuned (Reasoning),Q59,0.10144927536231882,230,230,paired
+Fine-tuned (Reasoning),Q106,0.19174041297935104,226,226,paired
+Fine-tuned (Reasoning),Q107,0.20126705653021443,228,228,paired
+Fine-tuned (Reasoning),Q108,0.23598130841121495,214,214,paired
+Fine-tuned (Reasoning),Q112,0.13839285714285718,224,224,paired
+Fine-tuned (Reasoning),Q113,0.1043478260869565,230,230,paired
+Fine-tuned (Reasoning),Q114,0.0811594202898551,230,230,paired
+Fine-tuned (Reasoning),Q121,0.049311926605504604,218,218,paired
+Fine-tuned (Reasoning),Q122,0.22159090909090906,220,220,paired
+Fine-tuned (Reasoning),Q123,0.042986425339366516,221,221,paired
+Fine-tuned (Reasoning),Q131,0.236231884057971,230,230,paired
+Fine-tuned (Reasoning),Q132,0.1318840579710145,230,230,paired
+Fine-tuned (Reasoning),Q133,0.20524017467248906,229,229,paired
+Fine-tuned (Reasoning),Q158,0.14782608695652172,230,230,paired
+Fine-tuned (Reasoning),Q159,0.17342995169082126,230,230,paired
+Fine-tuned (Reasoning),Q160,0.14578910120311392,157,157,paired
+Fine-tuned (Reasoning),Q164,0.06822612085769979,228,228,paired
+Fine-tuned (Reasoning),Q165,0.13100436681222705,229,229,paired
+Fine-tuned (Reasoning),Q166,0.10869565217391297,230,230,paired
+Fine-tuned (Reasoning),Q176,0.14995083579154375,226,226,paired
+Fine-tuned (Reasoning),Q177,0.2266865079365079,224,224,paired
+Fine-tuned (Reasoning),Q178,0.12053571428571432,224,224,paired
+Fine-tuned (Reasoning),Q199,0.17391304347826086,230,230,paired
+Fine-tuned (Reasoning),Q200,0.11956521739130432,230,230,paired
+Fine-tuned (Reasoning),Q201,0.2466666666666667,225,225,paired
+Fine-tuned (Reasoning),Q235,0.26307922272047835,223,223,paired
+Fine-tuned (Reasoning),Q236,0.3228228228228228,222,222,paired
+Fine-tuned (Reasoning),Q237,0.327536231884058,230,230,paired
+Fine-tuned (Direct),Q1,0.018840579710144894,230,230,paired
+Fine-tuned (Direct),Q2,0.12463768115942028,230,230,paired
+Fine-tuned (Direct),Q3,0.04347826086956522,230,230,paired
+Fine-tuned (Direct),Q46,0.02028985507246376,230,230,paired
+Fine-tuned (Direct),Q47,0.06956521739130431,230,230,paired
+Fine-tuned (Direct),Q48,0.10096618357487921,230,230,paired
+Fine-tuned (Direct),Q57,0.18695652173913044,230,230,paired
+Fine-tuned (Direct),Q58,0.07536231884057967,230,230,paired
+Fine-tuned (Direct),Q59,0.10144927536231885,230,230,paired
+Fine-tuned (Direct),Q106,0.032367149758454124,230,230,paired
+Fine-tuned (Direct),Q107,0.09661835748792272,230,230,paired
+Fine-tuned (Direct),Q108,0.026570048309178765,230,230,paired
+Fine-tuned (Direct),Q112,0.08260869565217391,230,230,paired
+Fine-tuned (Direct),Q113,0.055072463768115934,230,230,paired
+Fine-tuned (Direct),Q114,0.04637681159420291,230,230,paired
+Fine-tuned (Direct),Q121,0.06304347826086958,230,230,paired
+Fine-tuned (Direct),Q122,0.05869565217391304,230,230,paired
+Fine-tuned (Direct),Q123,0.06739130434782607,230,230,paired
+Fine-tuned (Direct),Q131,0.047826086956521685,230,230,paired
+Fine-tuned (Direct),Q132,0.09565217391304348,230,230,paired
+Fine-tuned (Direct),Q133,0.08550724637681158,230,230,paired
+Fine-tuned (Direct),Q158,0.08309178743961353,230,230,paired
+Fine-tuned (Direct),Q159,0.12463768115942028,230,230,paired
+Fine-tuned (Direct),Q160,0.07536231884057971,230,230,paired
+Fine-tuned (Direct),Q164,0.07971014492753624,230,230,paired
+Fine-tuned (Direct),Q165,0.030434782608695587,230,230,paired
+Fine-tuned (Direct),Q166,0.030434782608695587,230,230,paired
+Fine-tuned (Direct),Q176,0.06425120772946863,230,230,paired
+Fine-tuned (Direct),Q177,0.2135265700483092,230,230,paired
+Fine-tuned (Direct),Q178,0.1758454106280193,230,230,paired
+Fine-tuned (Direct),Q199,0.050724637681159444,230,230,paired
+Fine-tuned (Direct),Q200,0.09347826086956519,230,230,paired
+Fine-tuned (Direct),Q201,0.09239130434782608,230,230,paired
+Fine-tuned (Direct),Q235,0.03478260869565219,230,230,paired
+Fine-tuned (Direct),Q236,0.08985507246376813,230,230,paired
+Fine-tuned (Direct),Q237,0.08550724637681156,230,230,paired
